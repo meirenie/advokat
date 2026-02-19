@@ -1,0 +1,483 @@
+/* responsive.css - адаптивные стили для всех страниц */
+
+/* Общие адаптивные стили */
+@media (max-width: 1200px) {
+    .container {
+        padding: 0 30px;
+    }
+    
+    .hero-title {
+        font-size: 2.7rem;
+    }
+    
+    .section-title {
+        font-size: 2.2rem;
+    }
+}
+
+@media (max-width: 992px) {
+    /* Навигация */
+    .nav-menu {
+        position: fixed;
+        top: 80px;
+        right: -100%;
+        width: 80%;
+        max-width: 400px;
+        height: calc(100vh - 80px);
+        background-color: white;
+        flex-direction: column;
+        align-items: center;
+        padding: 50px 20px;
+        transition: var(--transition);
+        box-shadow: -5px 0 15px rgba(0, 0, 0, 0.1);
+        z-index: 999;
+        overflow-y: auto;
+    }
+    
+    .nav-menu.active {
+        right: 0;
+    }
+    
+    .nav-menu li {
+        margin: 0 0 25px 0;
+        width: 100%;
+        text-align: center;
+    }
+    
+    .nav-menu a {
+        font-size: 1.1rem;
+        padding: 10px 20px;
+        display: block;
+        border-radius: var(--border-radius);
+        transition: var(--transition);
+    }
+    
+    .nav-menu a:hover,
+    .nav-menu a.active {
+        background-color: var(--primary-color);
+        color: white;
+    }
+    
+    .menu-toggle {
+        display: flex;
+    }
+    
+    /* Герой секция */
+    .hero-content {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .hero-text {
+        padding-right: 0;
+        margin-bottom: 50px;
+    }
+    
+    .hero-buttons {
+        justify-content: center;
+    }
+    
+    /* Сетки */
+    .advantages-grid,
+    .specializations-grid,
+    .reviews-slider {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    /* Футер */
+    .footer-content {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 40px;
+    }
+    
+    /* Страницы */
+    .page-header h1 {
+        font-size: 2.5rem;
+    }
+    
+    .booking-container {
+        grid-template-columns: 1fr;
+    }
+    
+    .booking-info-container {
+        position: static;
+        margin-top: 40px;
+    }
+    
+    .contacts-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    /* Общие стили */
+    .container {
+        padding: 0 20px;
+    }
+    
+    .hero {
+        padding: 60px 0;
+    }
+    
+    .hero-title {
+        font-size: 2.2rem;
+    }
+    
+    .hero-subtitle {
+        font-size: 1.3rem;
+    }
+    
+    .section-title {
+        font-size: 2rem;
+    }
+    
+    /* Сетки */
+    .advantages-grid,
+    .specializations-grid,
+    .reviews-slider,
+    .specializations-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    /* Карточки */
+    .advantage-card,
+    .specialization-card,
+    .review-card {
+        padding: 25px;
+    }
+    
+    /* Секции */
+    .advantages,
+    .specializations,
+    .reviews,
+    .page-content {
+        padding: 60px 0;
+    }
+    
+    .cta {
+        padding: 80px 0;
+    }
+    
+    .cta h2 {
+        font-size: 2rem;
+    }
+    
+    /* Формы */
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+    
+    /* Футер */
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+    
+    /* Страница записей */
+    .appointments-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+    }
+    
+    .appointments-actions {
+        width: 100%;
+        justify-content: flex-start;
+    }
+    
+    .appointments-filters {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    
+    .filter-group {
+        width: 100%;
+    }
+    
+    .appointment-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+    
+    .appointment-status {
+        align-self: stretch;
+        text-align: center;
+    }
+    
+    .appointment-footer {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 15px;
+    }
+    
+    .appointment-actions {
+        justify-content: flex-start;
+    }
+    
+    /* Страница услуг */
+    .service-content {
+        grid-template-columns: 1fr;
+    }
+    
+    .service-header {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .service-icon {
+        margin-right: 0;
+        margin-bottom: 20px;
+    }
+    
+    .services-nav {
+        justify-content: flex-start;
+        overflow-x: auto;
+        flex-wrap: nowrap;
+    }
+    
+    /* Страница успехов */
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .cases-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 576px) {
+    /* Общие стили */
+    .hero-title {
+        font-size: 1.8rem;
+    }
+    
+    .hero-subtitle {
+        font-size: 1.1rem;
+    }
+    
+    .section-title {
+        font-size: 1.7rem;
+    }
+    
+    .btn {
+        padding: 10px 20px;
+        font-size: 0.9rem;
+    }
+    
+    .btn-large {
+        padding: 12px 30px;
+        font-size: 1rem;
+    }
+    
+    /* Логотип */
+    .logo-name {
+        font-size: 1.3rem;
+    }
+    
+    .logo-profession {
+        font-size: 0.8rem;
+    }
+    
+    /* Карточки */
+    .advantage-card h3,
+    .specialization-header h3 {
+        font-size: 1.2rem;
+    }
+    
+    /* Футер */
+    .footer {
+        padding: 40px 0 20px;
+    }
+    
+    .footer-section {
+        margin-bottom: 30px;
+    }
+    
+    /* Страницы */
+    .page-header h1 {
+        font-size: 2rem;
+    }
+    
+    .page-header p {
+        font-size: 1.1rem;
+    }
+    
+    .booking-form-container,
+    .contact-form-card,
+    .contact-info-card,
+    .appointments-container {
+        padding: 25px 20px;
+    }
+    
+    /* Формы */
+    .form-title,
+    .contact-title,
+    .appointments-title {
+        font-size: 1.8rem;
+    }
+    
+    /* Модальные окна */
+    .modal-content {
+        width: 95%;
+        margin: 10px;
+        padding: 20px;
+    }
+    
+    /* Статистика */
+    .stats-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .stat-number {
+        font-size: 2.5rem;
+    }
+    
+    /* Социальные ссылки */
+    .social-links {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 400px) {
+    /* Очень маленькие экраны */
+    .hero-title {
+        font-size: 1.6rem;
+    }
+    
+    .hero-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .hero-buttons .btn {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+    
+    .hero-buttons .btn:last-child {
+        margin-bottom: 0;
+    }
+    
+    .logo-text {
+        display: none;
+    }
+    
+    .nav-menu {
+        width: 100%;
+    }
+    
+    .social-links {
+        grid-template-columns: 1fr;
+    }
+    
+    .appointment-actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    
+    .appointment-actions .btn {
+        width: 100%;
+        margin-bottom: 10px;
+        text-align: center;
+    }
+    
+    .appointment-actions .btn:last-child {
+        margin-bottom: 0;
+    }
+}
+
+/* Портретная ориентация на мобильных устройствах */
+@media (max-height: 600px) and (orientation: portrait) {
+    .hero {
+        padding: 40px 0;
+    }
+    
+    .hero-title {
+        font-size: 1.8rem;
+    }
+    
+    .image-frame {
+        width: 250px;
+        height: 350px;
+    }
+    
+    .nav-menu {
+        padding-top: 30px;
+    }
+    
+    .nav-menu li {
+        margin-bottom: 15px;
+    }
+}
+
+/* Ландшафтная ориентация на мобильных устройствах */
+@media (max-height: 500px) and (orientation: landscape) {
+    .nav-menu {
+        padding: 20px;
+    }
+    
+    .nav-menu li {
+        margin-bottom: 15px;
+    }
+    
+    .hero {
+        padding: 40px 0;
+    }
+    
+    .image-frame {
+        width: 200px;
+        height: 250px;
+    }
+}
+
+/* Адаптация для печати */
+@media print {
+    .header,
+    .footer,
+    .menu-toggle,
+    .btn,
+    .booking-form,
+    .contact-form,
+    .social-links,
+    .emergency-card,
+    .contact-faq {
+        display: none !important;
+    }
+    
+    body {
+        font-size: 12pt;
+        line-height: 1.5;
+        color: #000;
+    }
+    
+    .container {
+        width: 100%;
+        max-width: none;
+        padding: 0;
+    }
+    
+    .page-header,
+    .page-content {
+        padding: 20px 0;
+    }
+    
+    .contact-info-card,
+    .contact-map-card,
+    .appointments-container {
+        box-shadow: none;
+        border: 1px solid #ddd;
+        page-break-inside: avoid;
+    }
+    
+    a {
+        color: #000;
+        text-decoration: none;
+    }
+    
+    a[href^="http"]:after {
+        content: " (" attr(href) ")";
+        font-size: 0.9em;
+        font-weight: normal;
+    }
+}

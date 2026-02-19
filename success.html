@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Успехи и кейсы | Адвокат Волков А.Н.</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="animations.css">
+    <link rel="stylesheet" href="success.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="images/logo.png">
+</head>
+<body>
+    <!-- Навигация -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="index.html" class="logo">
+                    <div class="logo-icon">⚖️</div>
+                    <div class="logo-text">
+                        <span class="logo-name">Волков А.Н.</span>
+                        <span class="logo-profession">Адвокат</span>
+                    </div>
+                </a>
+                
+                <button class="menu-toggle" id="menuToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="about.html">Обо мне</a></li>
+                    <li><a href="services.html">Услуги</a></li>
+                    <li><a href="success.html" class="active">Успехи</a></li>
+                    <li><a href="booking.html">Запись</a></li>
+                    <li><a href="appointments.html">Мои записи</a></li>
+                    <li><a href="contacts.html">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Заголовок страницы -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Успехи и кейсы</h1>
+            <p>Реальные дела и достижения в юридической практике</p>
+        </div>
+    </section>
+
+    <!-- Статистика -->
+    <section class="success-stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-number" data-count="200">0</div>
+                    <div class="stat-label">Выигранных дел</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-count="85">0</div>
+                    <div class="stat-label">Процент успеха</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-count="15">0</div>
+                    <div class="stat-label">Лет опыта</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-count="500">0</div>
+                    <div class="stat-label">Довольных клиентов</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Содержимое страницы -->
+    <section class="page-content">
+        <div class="container">
+            <!-- Фильтр кейсов -->
+            <div class="cases-filter">
+                <button class="filter-btn active" data-filter="all">Все кейсы</button>
+                <button class="filter-btn" data-filter="criminal">Уголовные</button>
+                <button class="filter-btn" data-filter="civil">Гражданские</button>
+                <button class="filter-btn" data-filter="corporate">Корпоративные</button>
+                <button class="filter-btn" data-filter="family">Семейные</button>
+            </div>
+
+            <!-- Кейсы -->
+            <div class="cases-grid">
+                <!-- Кейс 1 -->
+                <div class="case-card criminal" data-category="criminal">
+                    <div class="case-header">
+                        <span class="case-category criminal-badge">Уголовное право</span>
+                        <span class="case-year">2025</span>
+                    </div>
+                    <div class="case-content">
+                        <h3 class="case-title">Защита по делу о мошенничестве в особо крупном размере</h3>
+                        <p class="case-description">Клиент обвинялся в мошенничестве на сумму свыше 50 млн рублей. В результате тщательного анализа доказательств и разработки стратегии защиты удалось доказать отсутствие состава преступления.</p>
+                        <div class="case-result">
+                            <strong>Результат:</strong> Прекращение уголовного дела за отсутствием состава преступления.
+                        </div>
+                    </div>
+                    <div class="case-footer">
+                        <div class="case-details">
+                            <span><i class="fas fa-clock"></i> 8 месяцев</span>
+                            <span><i class="fas fa-scale-balanced"></i> Московский городской суд</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Кейс 2 -->
+                <div class="case-card civil" data-category="civil">
+                    <div class="case-header">
+                        <span class="case-category civil-badge">Гражданское право</span>
+                        <span class="case-year">2024</span>
+                    </div>
+                    <div class="case-content">
+                        <h3 class="case-title">Восстановление права собственности на квартиру</h3>
+                        <p class="case-description">Клиент был незаконно выселен из квартиры, право собственности на которую оспаривалось родственниками. Дело осложнялось утерей части документов и длительным сроком владения спорным имуществом.</p>
+                        <div class="case-result">
+                            <strong>Результат:</strong> Признание права собственности за клиентом, восстановление в правах.
+                        </div>
+                    </div>
+                    <div class="case-footer">
+                        <div class="case-details">
+                            <span><i class="fas fa-clock"></i> 14 месяцев</span>
+                            <span><i class="fas fa-scale-balanced"></i> Арбитражный суд Москвы</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Кейс 3 -->
+                <div class="case-card corporate" data-category="corporate">
+                    <div class="case-header">
+                        <span class="case-category corporate-badge">Корпоративное право</span>
+                        <span class="case-year">2023</span>
+                    </div>
+                    <div class="case-content">
+                        <h3 class="case-title">Защита интересов компании в налоговом споре</h3>
+                        <p class="case-description">Крупной IT-компании были предъявлены налоговые требования на сумму 120 млн рублей. Была проведена экспертиза документов и разработана стратегия оспаривания решения налоговой инспекции.</p>
+                        <div class="case-result">
+                            <strong>Результат:</strong> Сумма требований снижена на 70%, сохранена финансовая стабильность компании.
+                        </div>
+                    </div>
+                    <div class="case-footer">
+                        <div class="case-details">
+                            <span><i class="fas fa-clock"></i> 10 месяцев</span>
+                            <span><i class="fas fa-scale-balanced"></i> Арбитражный суд ЦАО</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Кейс 4 -->
+                <div class="case-card family" data-category="family">
+                    <div class="case-header">
+                        <span class="case-category family-badge">Семейное право</span>
+                        <span class="case-year">2022</span>
+                    </div>
+                    <div class="case-content">
+                        <h3 class="case-title">Спор об определении места жительства ребенка</h3>
+                        <p class="case-description">После развода супруги не могли договориться о месте жительства несовершеннолетнего ребенка. Дело осложнялось эмоциональной вовлеченностью сторон и конфликтными отношениями.</p>
+                        <div class="case-result">
+                            <strong>Результат:</strong> Определение места жительства ребенка с отцом, установление графика общения с матерью.
+                        </div>
+                    </div>
+                    <div class="case-footer">
+                        <div class="case-details">
+                            <span><i class="fas fa-clock"></i> 6 месяцев</span>
+                            <span><i class="fas fa-scale-balanced"></i> Замоскворецкий районный суд</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Кейс 5 -->
+                <div class="case-card criminal" data-category="criminal">
+                    <div class="case-header">
+                        <span class="case-category criminal-badge">Уголовное право</span>
+                        <span class="case-year">2021</span>
+                    </div>
+                    <div class="case-content">
+                        <h3 class="case-title">Защита по делу о причинении тяжкого вреда здоровью</h3>
+                        <p class="case-description">Клиент обвинялся в умышленном причинении тяжкого вреда здоровью. В ходе следствия удалось доказать факт необходимой обороны и отсутствие умысла на причинение тяжкого вреда.</p>
+                        <div class="case-result">
+                            <strong>Результат:</strong> Переквалификация на более мягкую статью, условный срок.
+                        </div>
+                    </div>
+                    <div class="case-footer">
+                        <div class="case-details">
+                            <span><i class="fas fa-clock"></i> 11 месяцев</span>
+                            <span><i class="fas fa-scale-balanced"></i> Басманный районный суд</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Кейс 6 -->
+                <div class="case-card civil" data-category="civil">
+                    <div class="case-header">
+                        <span class="case-category civil-badge">Гражданское право</span>
+                        <span class="case-year">2020</span>
+                    </div>
+                    <div class="case-content">
+                        <h3 class="case-title">Взыскание компенсации за нарушение прав потребителя</h3>
+                        <p class="case-description">Клиент приобрел автомобиль с существенными недостатками, которые не были устранены в рамках гарантийного ремонта. Автосалон отказывался возвращать деньги за бракованный товар.</p>
+                        <div class="case-result">
+                            <strong>Результат:</strong> Полное возмещение стоимости автомобиля + компенсация морального вреда + судебные издержки.
+                        </div>
+                    </div>
+                    <div class="case-footer">
+                        <div class="case-details">
+                            <span><i class="fas fa-clock"></i> 5 месяцев</span>
+                            <span><i class="fas fa-scale-balanced"></i> Пресненский районный суд</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Отзывы клиентов -->
+            <div class="testimonials-section">
+                <h2 class="section-title">Отзывы клиентов</h2>
+                <div class="testimonials-slider">
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p>"Благодаря Дмитрию Владимировичу наша компания избежала многомиллионных убытков в налоговом споре. Профессионал высочайшего уровня, всегда на связи, объясняет сложные юридические вопросы простым языком."</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-info">
+                                <strong>Сергей М.</strong>
+                                <span>Директор ООО "ТехноПрофи"</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p>"Когда моего мужа необоснованно обвинили в мошенничестве, мы обратились к Дмитрию Владимировичу. Он взялся за наше дело, и благодаря его профессионализму дело было прекращено. Очень благодарны за честность и dedication."</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-info">
+                                <strong>Елена К.</strong>
+                                <span>Клиент по уголовному делу</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p>"После смерти отца начался долгий спор о наследстве с другими родственниками.Дмитрий Владимирович не только выиграл дело, но и сделал это максимально тактично, сохранив отношения в семье. Спасибо!"</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-info">
+                                <strong>Волков А.Н.</strong>
+                                <span>Клиент по наследственному делу</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Награды и сертификаты -->
+            <div class="awards-section">
+                <h2 class="section-title">Награды и достижения</h2>
+                <div class="awards-grid">
+                    <div class="award-card">
+                        <div class="award-icon">
+                            <i class="fas fa-award"></i>
+                        </div>
+                        <div class="award-info">
+                            <h3>Лучший адвокат года 2022</h3>
+                            <p>Премия Московской адвокатской палаты за выдающиеся достижения в области уголовного права</p>
+                        </div>
+                    </div>
+                    
+                    <div class="award-card">
+                        <div class="award-icon">
+                            <i class="fas fa-medal"></i>
+                        </div>
+                        <div class="award-info">
+                            <h3>Золотая медаль "За верность профессии"</h3>
+                            <p>Награда Ассоциации юристов России за 15 лет безупречной юридической практики</p>
+                        </div>
+                    </div>
+                    
+                    <div class="award-card">
+                        <div class="award-icon">
+                            <i class="fas fa-trophy"></i>
+                        </div>
+                        <div class="award-info">
+                            <h3>Победитель конкурса "Юридический прецедент"</h3>
+                            <p>1 место в номинации "Лучшее судебное решение года" за дело о защите прав потребителей</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA секция -->
+    <section class="cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Хотите такого же результата?</h2>
+                <p>Запишитесь на консультацию и получите профессиональный анализ вашей ситуации</p>
+                <a href="booking.html" class="btn btn-primary btn-large">Записаться на консультацию</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <a href="index.html" class="logo footer-logo">
+                        <div class="logo-icon">⚖️</div>
+                        <div class="logo-text">
+                            <span class="logo-name">Волков А.Н.</span>
+                            <span class="logo-profession">Адвокат</span>
+                        </div>
+                    </a>
+                    <p class="footer-description">Профессиональная юридическая помощь по различным отраслям права с гарантией конфиденциальности и результата.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3 class="footer-title">Быстрые ссылки</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Главная</a></li>
+                        <li><a href="about.html">Обо мне</a></li>
+                        <li><a href="services.html">Услуги</a></li>
+                        <li><a href="success.html">Успехи</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3 class="footer-title">Контакты</h3>
+                    <ul class="footer-contacts">
+                        <li><i class="fas fa-map-marker-alt"></i> г. Москва, ул. Правды, д. 15</li>
+                        <li><i class="fas fa-phone"></i> +7 (495) 123-45-67</li>
+                        <li><i class="fas fa-envelope"></i> petrov@lawyer.ru</li>
+                        <li><i class="fas fa-clock"></i> Пн-Пт: 9:00-19:00</li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3 class="footer-title">Запись на консультацию</h3>
+                    <p>Заполните форму на сайте или позвоните по указанному номеру для записи.</p>
+                    <a href="booking.html" class="btn btn-secondary btn-small">Записаться онлайн</a>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 Адвокат Волков А.Н. Все права защищены.</p>
+                <p>Сайт не является публичной офертой</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="success.js"></script>
+</body>
+</html>

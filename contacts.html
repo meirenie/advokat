@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакты | Адвокат Волков А.Н.</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="animations.css">
+    <link rel="stylesheet" href="contacts.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="images/logo.png">
+</head>
+<body>
+    <!-- Навигация -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="index.html" class="logo">
+                    <div class="logo-icon">⚖️</div>
+                    <div class="logo-text">
+                        <span class="logo-name">Волков А.Н.</span>
+                        <span class="logo-profession">Адвокат</span>
+                    </div>
+                </a>
+                
+                <button class="menu-toggle" id="menuToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="about.html">Обо мне</a></li>
+                    <li><a href="services.html">Услуги</a></li>
+                    <li><a href="success.html">Успехи</a></li>
+                    <li><a href="booking.html">Запись</a></li>
+                    <li><a href="appointments.html">Мои записи</a></li>
+                    <li><a href="contacts.html" class="active">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Заголовок страницы -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Контакты</h1>
+            <p>Свяжитесь со мной любым удобным способом</p>
+        </div>
+    </section>
+
+    <!-- Содержимое страницы -->
+    <section class="page-content">
+        <div class="container">
+            <div class="contacts-container">
+                <!-- Контактная информация -->
+                <div class="contact-info-section">
+                    <div class="contact-info-card">
+                        <h2 class="contact-title">Контактная информация</h2>
+                        <p class="contact-subtitle">Я всегда на связи и готов помочь вам с решением юридических вопросов</p>
+                        
+                        <div class="contact-details">
+                            <div class="contact-detail">
+                                <div class="contact-icon">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                </div>
+                                <div class="contact-content">
+                                    <h4>Адрес офиса</h4>
+                                    <p>г. Москва, ул. Правды, д. 15, офис 304</p>
+                                    <p class="contact-note">Ближайшая станция метро: Тверская (5 минут пешком)</p>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-detail">
+                                <div class="contact-icon">
+                                    <i class="fas fa-phone"></i>
+                                </div>
+                                <div class="contact-content">
+                                    <h4>Телефон</h4>
+                                    <p>+7 (495) 123-45-67</p>
+                                    <p class="contact-note">Для срочных вопросов доступен круглосуточно</p>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-detail">
+                                <div class="contact-icon">
+                                    <i class="fas fa-envelope"></i>
+                                </div>
+                                <div class="contact-content">
+                                    <h4>Email</h4>
+                                    <p>petrov@lawyer.ru</p>
+                                    <p class="contact-note">Ответ в течение 24 часов в рабочие дни</p>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-detail">
+                                <div class="contact-icon">
+                                    <i class="fas fa-clock"></i>
+                                </div>
+                                <div class="contact-content">
+                                    <h4>Часы работы</h4>
+                                    <p>Понедельник - Пятница: 9:00 - 19:00</p>
+                                    <p>Суббота: 10:00 - 15:00</p>
+                                    <p>Воскресенье: выходной</p>
+                                    <p class="contact-note">Консультации по предварительной записи</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-social">
+                            <h4>Социальные сети</h4>
+                            <p>Следите за обновлениями и полезными материалами</p>
+                            <div class="social-links">
+                                <a href="#" class="social-link">
+                                    <i class="fab fa-telegram"></i>
+                                    <span>Telegram</span>
+                                </a>
+                                <a href="#" class="social-link">
+                                    <i class="fab fa-whatsapp"></i>
+                                    <span>WhatsApp</span>
+                                </a>
+                                <a href="#" class="social-link">
+                                    <i class="fab fa-vk"></i>
+                                    <span>ВКонтакте</span>
+                                </a>
+                                <a href="#" class="social-link">
+                                    <i class="fab fa-facebook"></i>
+                                    <span>Facebook</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Карта -->
+                    <div class="contact-map-card">
+                        <h3>Как добраться</h3>
+                        <div class="map-container" id="mapContainer">
+                            <!-- Здесь будет карта -->
+                            <div class="map-placeholder">
+                                <div class="map-overlay">
+                                    <i class="fas fa-map-marked-alt"></i>
+                                    <p>Карта загружается...</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="map-instructions">
+                            <h4>Инструкция как добраться:</h4>
+                            <ol>
+                                <li>Выход из метро "Тверская" в сторону ул. Тверская</li>
+                                <li>Пройдите 200 метров по ул. Тверская в сторону Кремля</li>
+                                <li>Поверните налево на ул. Правды</li>
+                                <li>Офис находится в 50 метрах, здание с вывеской "Юридический центр"</li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Форма обратной связи -->
+                <div class="contact-form-section">
+                    <div class="contact-form-card">
+                        <h2 class="form-title">Написать сообщение</h2>
+                        <p class="form-subtitle">Заполните форму ниже, и я свяжусь с вами в ближайшее время</p>
+                        
+                        <form id="contactForm" class="contact-form">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="contactName" class="form-label">Ваше имя *</label>
+                                    <input type="text" id="contactName" name="name" class="form-control" placeholder="Иван Иванов" required>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="contactPhone" class="form-label">Телефон *</label>
+                                    <input type="tel" id="contactPhone" name="phone" class="form-control" placeholder="+7 (999) 999-99-99" required>
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="contactEmail" class="form-label">Email *</label>
+                                <input type="email" id="contactEmail" name="email" class="form-control" placeholder="example@mail.ru" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="contactSubject" class="form-label">Тема сообщения</label>
+                                <select id="contactSubject" name="subject" class="form-control">
+                                    <option value="">Выберите тему</option>
+                                    <option value="consultation">Консультация</option>
+                                    <option value="document">Анализ документов</option>
+                                    <option value="representation">Представительство в суде</option>
+                                    <option value="other">Другое</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="contactMessage" class="form-label">Сообщение *</label>
+                                <textarea id="contactMessage" name="message" class="form-control" rows="6" placeholder="Опишите вашу ситуацию или вопрос подробно..." required></textarea>
+                            </div>
+                            
+                            <div class="form-group checkbox-group">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" id="contactPrivacy" name="privacy" required>
+                                    <span class="checkbox-custom"></span>
+                                    <span class="checkbox-text">Я согласен(а) с <a href="#" class="privacy-link">политикой конфиденциальности</a> и обработкой персональных данных *</span>
+                                </label>
+                            </div>
+                            
+                            <div class="form-group">
+                                <div class="g-recaptcha" data-sitekey="your-site-key"></div>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-primary btn-large btn-block">
+                                <span class="btn-text">Отправить сообщение</span>
+                                <span class="btn-loader" style="display: none;">
+                                    <i class="fas fa-spinner fa-spin"></i>
+                                </span>
+                            </button>
+                        </form>
+                    </div>
+                    
+                    <!-- Экстренная помощь -->
+                    <div class="emergency-card">
+                        <div class="emergency-icon">
+                            <i class="fas fa-exclamation-triangle"></i>
+                        </div>
+                        <div class="emergency-content">
+                            <h3>Экстренная юридическая помощь</h3>
+                            <p>Если вам нужна срочная юридическая помощь (задержание, обыск, арест), звоните по телефону экстренной связи:</p>
+                            <div class="emergency-phone">
+                                <i class="fas fa-phone-alt"></i>
+                                <a href="tel:+74951234567">+7 (495) 123-45-67</a>
+                            </div>
+                            <p class="emergency-note">Круглосуточно, без выходных. Конфиденциальность гарантирована.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Часто задаваемые вопросы -->
+                    <div class="contact-faq">
+                        <h3>Частые вопросы о связи</h3>
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <span>Как быстро вы отвечаете на сообщения?</span>
+                                <i class="fas fa-chevron-down"></i>
+                            </div>
+                            <div class="faq-answer">
+                                <p>На электронные письма я отвечаю в течение 24 часов в рабочие дни. На срочные звонки отвечаю немедленно или перезваниваю в течение часа.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <span>Можно ли получить консультацию в нерабочее время?</span>
+                                <i class="fas fa-chevron-down"></i>
+                            </div>
+                            <div class="faq-answer">
+                                <p>Да, для экстренных случаев доступна круглосуточная поддержка по телефону. Для плановых консультаций в нерабочее время возможна запись на удобное время.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <span>Есть ли парковка возле офиса?</span>
+                                <i class="fas fa-chevron-down"></i>
+                            </div>
+                            <div class="faq-answer">
+                                <p>Да, возле офиса есть платная парковка. Также доступны несколько бесплатных парковочных мест для клиентов по предварительной записи.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <a href="index.html" class="logo footer-logo">
+                        <div class="logo-icon">⚖️</div>
+                        <div class="logo-text">
+                            <span class="logo-name">Петров А.И.</span>
+                            <span class="logo-profession">Адвокат</span>
+                        </div>
+                    </a>
+                    <p class="footer-description">Профессиональная юридическая помощь по различным отраслям права с гарантией конфиденциальности и результата.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3 class="footer-title">Быстрые ссылки</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Главная</a></li>
+                        <li><a href="about.html">Обо мне</a></li>
+                        <li><a href="services.html">Услуги</a></li>
+                        <li><a href="success.html">Успехи</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3 class="footer-title">Контакты</h3>
+                    <ul class="footer-contacts">
+                        <li><i class="fas fa-map-marker-alt"></i> г. Москва, ул. Правды, д. 15</li>
+                        <li><i class="fas fa-phone"></i> +7 (495) 123-45-67</li>
+                        <li><i class="fas fa-envelope"></i> petrov@lawyer.ru</li>
+                        <li><i class="fas fa-clock"></i> Пн-Пт: 9:00-19:00</li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3 class="footer-title">Запись на консультацию</h3>
+                    <p>Заполните форму на сайте или позвоните по указанному номеру для записи.</p>
+                    <a href="booking.html" class="btn btn-secondary btn-small">Записаться онлайн</a>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 Адвокат Волков А.Н. Все права защищены.</p>
+                <p>Сайт не является публичной офертой</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Script для карты -->
+    <script src="https://api-maps.yandex.ru/2.1/?apikey=ваш_api_ключ&lang=ru_RU"></script>
+    <script src="script.js"></script>
+    <script src="contacts.js"></script>
+</body>
+</html>

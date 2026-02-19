@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Запись на консультацию | Адвокат Волков А.Н.</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="animations.css">
+    <link rel="stylesheet" href="booking.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="images/logo.png">
+</head>
+<body>
+    <!-- Навигация -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="index.html" class="logo">
+                    <div class="logo-icon">⚖️</div>
+                    <div class="logo-text">
+                        <span class="logo-name">Волков А.Н.</span>
+                        <span class="logo-profession">Адвокат</span>
+                    </div>
+                </a>
+                
+                <button class="menu-toggle" id="menuToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="about.html">Обо мне</a></li>
+                    <li><a href="services.html">Услуги</a></li>
+                    <li><a href="success.html">Успехи</a></li>
+                    <li><a href="booking.html" class="active">Запись</a></li>
+                    <li><a href="appointments.html">Мои записи</a></li>
+                    <li><a href="contacts.html">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Заголовок страницы -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Запись на консультацию</h1>
+            <p>Выберите удобное время и заполните форму для записи</p>
+        </div>
+    </section>
+
+    <!-- Содержимое страницы -->
+    <section class="page-content">
+        <div class="container">
+            <div class="booking-container">
+                <!-- Форма записи -->
+                <div class="booking-form-section">
+                    <div class="booking-form-container">
+                        <h2 class="form-title">Записаться на прием</h2>
+                        <p class="form-subtitle">Заполните форму ниже, и мы свяжемся с вами для подтверждения записи</p>
+                        
+                        <form id="bookingForm" class="booking-form">
+                            <div class="form-group">
+                                <label for="service" class="form-label">Выберите услугу *</label>
+                                <select id="service" name="service" class="form-control" required>
+                                    <option value="">Выберите тип консультации</option>
+                                    <option value="consultation">Первичная консультация (3 000 ₽)</option>
+                                    <option value="criminal">Консультация по уголовному делу (5 000 ₽)</option>
+                                    <option value="civil">Консультация по гражданскому делу (4 000 ₽)</option>
+                                    <option value="corporate">Консультация по корпоративному праву (6 000 ₽)</option>
+                                    <option value="family">Консультация по семейному праву (4 000 ₽)</option>
+                                    <option value="document">Анализ документов (5 000 ₽)</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="date" class="form-label">Дата консультации *</label>
+                                    <input type="date" id="date" name="date" class="form-control" required>
+                                    <div class="form-hint">Консультации проводятся с понедельника по пятницу</div>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="time" class="form-label">Время *</label>
+                                    <select id="time" name="time" class="form-control" required>
+                                        <option value="">Выберите время</option>
+                                        <!-- Время будет заполнено динамически -->
+                                    </select>
+                                    <div class="form-hint">Доступное время обновится после выбора даты</div>
+                                </div>
+                            </div>
+                            
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="name" class="form-label">Ваше ФИО *</label>
+                                    <input type="text" id="name" name="name" class="form-control" placeholder="Иванов Иван Иванович" required>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="phone" class="form-label">Телефон *</label>
+                                    <input type="tel" id="phone" name="phone" class="form-control" placeholder="+7 (999) 999-99-99" required>
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="email" class="form-label">Email *</label>
+                                <input type="email" id="email" name="email" class="form-control" placeholder="example@mail.ru" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="consultationType" class="form-label">Формат консультации</label>
+                                <div class="radio-group">
+                                    <label class="radio-label">
+                                        <input type="radio" name="consultationType" value="office" checked>
+                                        <span class="radio-custom"></span>
+                                        <span class="radio-text">Очно в офисе</span>
+                                    </label>
+                                    <label class="radio-label">
+                                        <input type="radio" name="consultationType" value="online">
+                                        <span class="radio-custom"></span>
+                                        <span class="radio-text">Онлайн (Zoom/Skype)</span>
+                                    </label>
+                                    <label class="radio-label">
+                                        <input type="radio" name="consultationType" value="phone">
+                                        <span class="radio-custom"></span>
+                                        <span class="radio-text">Телефонная консультация</span>
+                                    </label>
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="comments" class="form-label">Комментарий к заявке</label>
+                                <textarea id="comments" name="comments" class="form-control" rows="4" placeholder="Опишите кратко суть вашего вопроса или ситуации..."></textarea>
+                            </div>
+                            
+                            <div class="form-group checkbox-group">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" id="privacyPolicy" name="privacyPolicy" required>
+                                    <span class="checkbox-custom"></span>
+                                    <span class="checkbox-text">Я согласен(а) с <a href="#" class="privacy-link">политикой конфиденциальности</a> и обработкой персональных данных *</span>
+                                </label>
+                            </div>
+                            
+                            <div class="form-group checkbox-group">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" id="newsletter" name="newsletter">
+                                    <span class="checkbox-custom"></span>
+                                    <span class="checkbox-text">Хочу получать полезные юридические материалы и новости</span>
+                                </label>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-primary btn-large btn-block">
+                                <span class="btn-text">Записаться на консультацию</span>
+                                <span class="btn-loader" style="display: none;">
+                                    <i class="fas fa-spinner fa-spin"></i>
+                                </span>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+                
+                <!-- Информация о записи -->
+                <div class="booking-info-section">
+                    <div class="booking-info-container">
+                        <h3 class="info-title">Информация о консультации</h3>
+                        
+                        <div class="info-card">
+                            <div class="info-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="info-content">
+                                <h4>Длительность консультации</h4>
+                                <p>Первичная консультация длится 1 час. Этого времени достаточно, чтобы разобрать вашу ситуацию и наметить план действий.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="info-card">
+                            <div class="info-icon">
+                                <i class="fas fa-file-contract"></i>
+                            </div>
+                            <div class="info-content">
+                                <h4>Что нужно подготовить</h4>
+                                <p>Для более эффективной консультации подготовьте все имеющиеся документы, связанные с вашей ситуацией.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="info-card">
+                            <div class="info-icon">
+                                <i class="fas fa-shield-alt"></i>
+                            </div>
+                            <div class="info-content">
+                                <h4>Конфиденциальность</h4>
+                                <p>Все обсуждаемые на консультации вопросы защищены адвокатской тайной. Ваша информация в безопасности.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="price-info-card">
+                            <h4>Стоимость консультации</h4>
+                            <div class="price-display">
+                                <span class="price-label">Выбранная услуга:</span>
+                                <span class="service-name" id="selectedServiceName">Не выбрана</span>
+                                <div class="price-amount">
+                                    <span class="price-value" id="priceValue">0</span>
+                                    <span class="currency">₽</span>
+                                </div>
+                            </div>
+                            <div class="price-note">
+                                <i class="fas fa-info-circle"></i>
+                                <span>Оплата производится после консультации наличными или переводом на карту</span>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-info-card">
+                            <h4>Контакты для связи</h4>
+                            <div class="contact-item">
+                                <i class="fas fa-phone"></i>
+                                <span>+7 (495) 123-45-67</span>
+                            </div>
+                            <div class="contact-item">
+                                <i class="fas fa-envelope"></i>
+                                <span>petrov@lawyer.ru</span>
+                            </div>
+                            <div class="contact-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>г. Москва, ул. Правды, д. 15</span>
+                            </div>
+                            <div class="contact-item">
+                                <i class="fas fa-clock"></i>
+                                <span>Пн-Пт: 9:00-19:00, Сб: 10:00-15:00</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Часто задаваемые вопросы -->
+            <div class="faq-section">
+                <h2 class="section-title">Часто задаваемые вопросы</h2>
+                <div class="faq-container">
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <span>Можно ли перенести или отменить запись?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Да, вы можете перенести или отменить запись не позднее чем за 24 часа до назначенного времени. Для этого перейдите в раздел "Мои записи" или свяжитесь со мной по телефону.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <span>Что делать, если нужна срочная консультация?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Для срочных вопросов доступна услуга экстренной консультации. Позвоните по указанному телефону, и мы постараемся найти для вас ближайшее доступное время.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <span>Нужно ли платить за отмененную консультацию?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Нет, если вы отменили запись заранее (минимум за 24 часа). В случае неявки без предупреждения может взиматься штраф в размере 50% от стоимости консультации.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <span>Можно ли получить консультацию онлайн?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Да, доступны онлайн-консультации через Zoom, Skype или другие удобные для вас платформы. При записи выберите соответствующий формат консультации.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <a href="index.html" class="logo footer-logo">
+                        <div class="logo-icon">⚖️</div>
+                        <div class="logo-text">
+                            <span class="logo-name">Волков А.Н.</span>
+                            <span class="logo-profession">Адвокат</span>
+                        </div>
+                    </a>
+                    <p class="footer-description">Профессиональная юридическая помощь по различным отраслям права с гарантией конфиденциальности и результата.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3 class="footer-title">Быстрые ссылки</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Главная</a></li>
+                        <li><a href="about.html">Обо мне</a></li>
+                        <li><a href="services.html">Услуги</a></li>
+                        <li><a href="success.html">Успехи</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3 class="footer-title">Контакты</h3>
+                    <ul class="footer-contacts">
+                        <li><i class="fas fa-map-marker-alt"></i> г. Москва, ул. Правды, д. 15</li>
+                        <li><i class="fas fa-phone"></i> +7 (495) 123-45-67</li>
+                        <li><i class="fas fa-envelope"></i> petrov@lawyer.ru</li>
+                        <li><i class="fas fa-clock"></i> Пн-Пт: 9:00-19:00</li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3 class="footer-title">Запись на консультацию</h3>
+                    <p>Заполните форму на сайте или позвоните по указанному номеру для записи.</p>
+                    <a href="booking.html" class="btn btn-secondary btn-small">Записаться онлайн</a>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 Адвокат Волков А.Н. Все права защищены.</p>
+                <p>Сайт не является публичной офертой</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="booking.js"></script>
+    <script src="form-validation.js"></script>
+</body>
+</html>

@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Обо мне | Адвокат Волков А.Н.</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="animations.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="images/logo.png">
+</head>
+<body>
+    <!-- Навигация (такая же как на главной) -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="index.html" class="logo">
+                    <div class="logo-icon">⚖️</div>
+                    <div class="logo-text">
+                        <span class="logo-name">Волков А.Н.</span>
+                        <span class="logo-profession">Адвокат</span>
+                    </div>
+                </a>
+                
+                <button class="menu-toggle" id="menuToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="about.html" class="active">Обо мне</a></li>
+                    <li><a href="services.html">Услуги</a></li>
+                    <li><a href="success.html">Успехи</a></li>
+                    <li><a href="booking.html">Запись</a></li>
+                    <li><a href="appointments.html">Мои записи</a></li>
+                    <li><a href="contacts.html">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Заголовок страницы -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Обо мне</h1>
+            <p>Профессиональный опыт и квалификация</p>
+        </div>
+    </section>
+
+    <!-- Содержимое страницы -->
+    <section class="page-content">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-main">
+                    <div class="about-image">
+                        <img src="images/adbokat.jfif" alt="Адвокат Волков А.Н.">
+                    </div>
+                    
+                    <div class="about-text">
+                        <h2>Александр Николаевич Волков</h2>
+                        <p class="about-subtitle">Адвокат, член Адвокатской палаты г. Москвы</p>
+                        
+                        <p>Я занимаюсь юридической практикой более 15 лет, специализируясь на уголовном, гражданском и корпоративном праве. За годы работы я помог сотням клиентов защитить свои права и интересы в судах различных инстанций.</p>
+                        
+                        <p>Мой подход к работе основан на глубоком анализе каждой ситуации, тщательной подготовке к процессу и индивидуальном подходе к каждому клиенту. Я убежден, что успех в юридической практике зависит не только от знания закона, но и от умения находить нестандартные решения в самых сложных ситуациях.</p>
+                        
+                        <h3>Образование</h3>
+                        <ul class="about-list">
+                            <li><strong>Московский государственный университет им. М.В. Ломоносова</strong> - Юридический факультет (2002-2007)</li>
+                            <li><strong>Аспирантура МГУ</strong> - Уголовное право и криминология (2007-2010)</li>
+                            <li><strong>Кандидат юридических наук</strong> - Диссертация на тему "Современные проблемы защиты прав обвиняемого в уголовном процессе" (2010)</li>
+                        </ul>
+                        
+                        <h3>Повышение квалификации</h3>
+                        <ul class="about-list">
+                            <li>Специализация по международному праву в Гаагской академии международного права (Нидерланды, 2015)</li>
+                            <li>Курс "Современные методики защиты в арбитражных судах" (Российская школа частного права, 2018)</li>
+                            <li>Семинар "Цифровые доказательства в судебном процессе" (Московская государственная юридическая академия, 2021)</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="about-stats">
+                    <div class="stat-card">
+                        <div class="stat-number">15+</div>
+                        <div class="stat-text">лет опыта</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">200+</div>
+                        <div class="stat-text">выигранных дел</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">500+</div>
+                        <div class="stat-text">довольных клиентов</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">85%</div>
+                        <div class="stat-text">успешных дел</div>
+                    </div>
+                </div>
+                
+                <div class="about-certificates">
+                    <h3>Сертификаты и членства</h3>
+                    <div class="certificates-grid">
+                        <div class="certificate-item">
+                            <i class="fas fa-award"></i>
+                            <p>Член Адвокатской палаты г. Москвы</p>
+                        </div>
+                        <div class="certificate-item">
+                            <i class="fas fa-award"></i>
+                            <p>Сертифицированный специалист по международному праву</p>
+                        </div>
+                        <div class="certificate-item">
+                            <i class="fas fa-award"></i>
+                            <p>Член Ассоциации юристов России</p>
+                        </div>
+                        <div class="certificate-item">
+                            <i class="fas fa-award"></i>
+                            <p>Эксперт в области корпоративного права</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Футер (такой же как на главной) -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <a href="index.html" class="logo footer-logo">
+                        <div class="logo-icon">⚖️</div>
+                        <div class="logo-text">
+                            <span class="logo-name">Волков А.Н.</span>
+                            <span class="logo-profession">Адвокат</span>
+                        </div>
+                    </a>
+                    <p class="footer-description">Профессиональная юридическая помощь по различным отраслям права с гарантией конфиденциальности и результата.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3 class="footer-title">Быстрые ссылки</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Главная</a></li>
+                        <li><a href="about.html">Обо мне</a></li>
+                        <li><a href="services.html">Услуги</a></li>
+                        <li><a href="success.html">Успехи</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3 class="footer-title">Контакты</h3>
+                    <ul class="footer-contacts">
+                        <li><i class="fas fa-map-marker-alt"></i> г. Москва, ул. Правды, д. 15</li>
+                        <li><i class="fas fa-phone"></i> +7 (495) 123-45-67</li>
+                        <li><i class="fas fa-envelope"></i> petrov@lawyer.ru</li>
+                        <li><i class="fas fa-clock"></i> Пн-Пт: 9:00-19:00</li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3 class="footer-title">Запись на консультацию</h3>
+                    <p>Заполните форму на сайте или позвоните по указанному номеру для записи.</p>
+                    <a href="booking.html" class="btn btn-secondary btn-small">Записаться онлайн</a>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 Адвокат Волков А.Н. Все права защищены.</p>
+                <p>Сайт не является публичной офертой</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

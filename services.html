@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Услуги | Адвокат Волков А.Н.</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="animations.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="images/logo.png">
+</head>
+<body>
+    <!-- Навигация -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="index.html" class="logo">
+                    <div class="logo-icon">⚖️</div>
+                    <div class="logo-text">
+                        <span class="logo-name">Волков А.Н.</span>
+                        <span class="logo-profession">Адвокат</span>
+                    </div>
+                </a>
+                
+                <button class="menu-toggle" id="menuToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="about.html">Обо мне</a></li>
+                    <li><a href="services.html" class="active">Услуги</a></li>
+                    <li><a href="success.html">Успехи</a></li>
+                    <li><a href="booking.html">Запись</a></li>
+                    <li><a href="appointments.html">Мои записи</a></li>
+                    <li><a href="contacts.html">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Заголовок страницы -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Услуги</h1>
+            <p>Профессиональная юридическая помощь по всем отраслям права</p>
+        </div>
+    </section>
+
+    <!-- Содержимое страницы -->
+    <section class="page-content">
+        <div class="container">
+            <!-- Навигация по услугам -->
+            <div class="services-nav" id="servicesNav">
+                <a href="#criminal" class="service-nav-link active">Уголовное право</a>
+                <a href="#civil" class="service-nav-link">Гражданское право</a>
+                <a href="#corporate" class="service-nav-link">Корпоративное право</a>
+                <a href="#family" class="service-nav-link">Семейное право</a>
+                <a href="#administrative" class="service-nav-link">Административное право</a>
+                <a href="#consultation" class="service-nav-link">Консультации</a>
+            </div>
+
+            <!-- Секция уголовного права -->
+            <div class="service-section" id="criminal">
+                <div class="service-header">
+                    <div class="service-icon criminal-bg">
+                        <i class="fas fa-gavel"></i>
+                    </div>
+                    <div class="service-title">
+                        <h2>Уголовное право</h2>
+                        <p>Защита прав и интересов на всех стадиях уголовного процесса</p>
+                    </div>
+                </div>
+                
+                <div class="service-content">
+                    <div class="service-description">
+                        <h3>Комплексная защита по уголовным делам</h3>
+                        <p>Представление интересов обвиняемых, подозреваемых и потерпевших на всех стадиях уголовного судопроизводства. Индивидуальный подход к каждому делу, тщательный анализ доказательств, разработка эффективной стратегии защиты.</p>
+                        
+                        <div class="service-features">
+                            <div class="feature">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Защита на стадии следствия</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Участие в судебных заседаниях</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Обжалование приговоров и решений</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Досрочное освобождение</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Адвокатский запрос и сбор доказательств</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="service-cases">
+                        <h3>Примеры дел:</h3>
+                        <ul>
+                            <li>Защита по делам о мошенничестве</li>
+                            <li>Дела о причинении тяжкого вреда здоровью</li>
+                            <li>Наркотические преступления</li>
+                            <li>Экономические преступления</li>
+                            <li>Преступления против собственности</li>
+                        </ul>
+                        
+                        <a href="booking.html" class="btn btn-primary">Записаться на консультацию</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Секция гражданского права -->
+            <div class="service-section" id="civil">
+                <div class="service-header">
+                    <div class="service-icon civil-bg">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <div class="service-title">
+                        <h2>Гражданское право</h2>
+                        <p>Решение споров в сфере гражданских правоотношений</p>
+                    </div>
+                </div>
+                
+                <div class="service-content">
+                    <div class="service-description">
+                        <h3>Защита гражданских прав и интересов</h3>
+                        <p>Представление интересов в гражданских спорах любой сложности. Помощь в восстановлении нарушенных прав, взыскании убытков, компенсации морального вреда. Подготовка исковых заявлений, представление в суде, исполнительное производство.</p>
+                        
+                        <div class="service-features">
+                            <div class="feature">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Жилищные споры</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Наследственные дела</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Защита прав потребителей</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Споры по недвижимости</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Взыскание долгов</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="service-cases">
+                        <h3>Примеры дел:</h3>
+                        <ul>
+                            <li>Признание права собственности</li>
+                            <li>Раздел имущества</li>
+                            <li>Оспаривание сделок</li>
+                            <li>Взыскание неустойки</li>
+                            <li>Возмещение ущерба</li>
+                        </ul>
+                        
+                        <a href="booking.html" class="btn btn-primary">Записаться на консультацию</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Секция корпоративного права -->
+            <div class="service-section" id="corporate">
+                <div class="service-header">
+                    <div class="service-icon corporate-bg">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <div class="service-title">
+                        <h2>Корпоративное право</h2>
+                        <p>Юридическое сопровождение бизнеса</p>
+                    </div>
+                </div>
+                
+                <div class="service-content">
+                    <div class="service-description">
+                        <h3>Комплексное юридическое обслуживание бизнеса</h3>
+                        <p>Правовая поддержка компаний на всех этапах развития: от регистрации до ликвидации. Разработка договоров, правовой аудит, сопровождение сделок, разрешение корпоративных конфликтов, представительство в арбитражных судах.</p>
+                        
+                        <div class="service-features">
+                            <div class="feature">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Регистрация и ликвидация компаний</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Договорная работа</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Корпоративные споры</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Налоговые споры</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Банкротство юридических лиц</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="service-cases">
+                        <h3>Примеры дел:</h3>
+                        <ul>
+                            <li>Создание и реорганизация компаний</li>
+                            <li>Разработка уставных документов</li>
+                            <li>Сопровождение M&A сделок</li>
+                            <li>Защита в ФАС</li>
+                            <li>Арбитражные споры</li>
+                        </ul>
+                        
+                        <a href="booking.html" class="btn btn-primary">Записаться на консультацию</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Секция семейного права -->
+            <div class="service-section" id="family">
+                <div class="service-header">
+                    <div class="service-icon family-bg">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <div class="service-title">
+                        <h2>Семейное право</h2>
+                        <p>Решение споров в семейных отношениях</p>
+                    </div>
+                </div>
+                
+                <div class="service-content">
+                    <div class="service-description">
+                        <h3>Защита семейных прав и интересов</h3>
+                        <p>Юридическая помощь в решении семейных споров с максимальным учетом интересов клиента и минимальными эмоциональными потерями. Ведение дел о разводе, разделе имущества, определении места жительства детей, взыскании алиментов.</p>
+                        
+                        <div class="service-features">
+                            <div class="feature">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Расторжение брака</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Раздел совместного имущества</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Определение места жительства детей</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Взыскание алиментов</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Установление отцовства</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="service-cases">
+                        <h3>Примеры дел:</h3>
+                        <ul>
+                            <li>Развод с иностранным элементом</li>
+                            <li>Брачный договор</li>
+                            <li>Оспаривание отцовства</li>
+                            <li>Лишение родительских прав</li>
+                            <li>Определение порядка общения с детьми</li>
+                        </ul>
+                        
+                        <a href="booking.html" class="btn btn-primary">Записаться на консультацию</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Секция административного права -->
+            <div class="service-section" id="administrative">
+                <div class="service-header">
+                    <div class="service-icon admin-bg">
+                        <i class="fas fa-landmark"></i>
+                    </div>
+                    <div class="service-title">
+                        <h2>Административное право</h2>
+                        <p>Защита от неправомерных действий государственных органов</p>
+                    </div>
+                </div>
+                
+                <div class="service-content">
+                    <div class="service-description">
+                        <h3>Оспаривание действий и решений государственных органов</h3>
+                        <p>Юридическая защита от неправомерных действий должностных лиц, обжалование постановлений, защита в делах об административных правонарушениях. Представление интересов в отношениях с государственными и муниципальными органами.</p>
+                        
+                        <div class="service-features">
+                            <div class="feature">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Обжалование постановлений ГИБДД</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Споры с налоговыми органами</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Защита в делах об административных правонарушениях</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Оспаривание действий чиновников</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Лицензирование и разрешительная деятельность</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="service-cases">
+                        <h3>Примеры дел:</h3>
+                        <ul>
+                            <li>Обжалование штрафов ГИБДД</li>
+                            <li>Споры с Роспотребнадзором</li>
+                            <li>Дела о нарушении ПДД</li>
+                            <li>Оспаривание кадастровой стоимости</li>
+                            <li>Получение лицензий и разрешений</li>
+                        </ul>
+                        
+                        <a href="booking.html" class="btn btn-primary">Записаться на консультацию</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Секция консультаций -->
+            <div class="service-section" id="consultation">
+                <div class="service-header">
+                    <div class="service-icon consultation-bg">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                    <div class="service-title">
+                        <h2>Юридические консультации</h2>
+                        <p>Профессиональные консультации по правовым вопросам</p>
+                    </div>
+                </div>
+                
+                <div class="service-content">
+                    <div class="service-description">
+                        <h3>Устные и письменные консультации</h3>
+                        <p>Предоставление квалифицированных юридических консультаций по всем отраслям права. Анализ документов, оценка правовых рисков, разработка стратегии решения проблемы. Консультации доступны в различных форматах: очно, онлайн, по телефону.</p>
+                        
+                        <div class="service-features">
+                            <div class="feature">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Устные консультации</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Письменные заключения</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Анализ документов и договоров</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Оценка правовых рисков</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Разработка правовой позиции</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="service-cases">
+                        <h3>Формы консультаций:</h3>
+                        <ul>
+                            <li>Первичная консультация (30 мин)</li>
+                            <li>Расширенная консультация (60 мин)</li>
+                            <li>Онлайн-консультация</li>
+                            <li>Консультация по документам</li>
+                            <li>Комплексный правовой анализ</li>
+                        </ul>
+                        
+                        <a href="booking.html" class="btn btn-primary">Записаться на консультацию</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Таблица цен -->
+            <div class="pricing-section">
+                <h2 class="section-title">Стоимость услуг</h2>
+                <div class="pricing-table">
+                    <div class="pricing-card">
+                        <div class="pricing-header">
+                            <h3>Консультация</h3>
+                            <div class="price">3 000 ₽</div>
+                            <p class="price-period">за 1 час</p>
+                        </div>
+                        <ul class="pricing-features">
+                            <li>Анализ ситуации</li>
+                            <li>Разъяснение прав</li>
+                            <li>Рекомендации по действиям</li>
+                            <li>Обзор документов</li>
+                        </ul>
+                        <a href="booking.html" class="btn btn-primary">Записаться</a>
+                    </div>
+                    
+                    <div class="pricing-card featured">
+                        <div class="pricing-header">
+                            <div class="popular-badge">Популярно</div>
+                            <h3>Ведение дела</h3>
+                            <div class="price">от 15 000 ₽</div>
+                            <p class="price-period">за этап</p>
+                        </div>
+                        <ul class="pricing-features">
+                            <li>Разработка стратегии</li>
+                            <li>Подготовка документов</li>
+                            <li>Представление в суде</li>
+                            <li>Обжалование решений</li>
+                        </ul>
+                        <a href="booking.html" class="btn btn-primary">Записаться</a>
+                    </div>
+                    
+                    <div class="pricing-card">
+                        <div class="pricing-header">
+                            <h3>Абонентское обслуживание</h3>
+                            <div class="price">от 30 000 ₽</div>
+                            <p class="price-period">в месяц</p>
+                        </div>
+                        <ul class="pricing-features">
+                            <li>Неограниченные консультации</li>
+                            <li>Договорная работа</li>
+                            <li>Правовой аудит</li>
+                            <li>Представительство</li>
+                        </ul>
+                        <a href="booking.html" class="btn btn-primary">Записаться</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <a href="index.html" class="logo footer-logo">
+                        <div class="logo-icon">⚖️</div>
+                        <div class="logo-text">
+                            <span class="logo-name">Волков А.Н.</span>
+                            <span class="logo-profession">Адвокат</span>
+                        </div>
+                    </a>
+                    <p class="footer-description">Профессиональная юридическая помощь по различным отраслям права с гарантией конфиденциальности и результата.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3 class="footer-title">Быстрые ссылки</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Главная</a></li>
+                        <li><a href="about.html">Обо мне</a></li>
+                        <li><a href="services.html">Услуги</a></li>
+                        <li><a href="success.html">Успехи</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3 class="footer-title">Контакты</h3>
+                    <ul class="footer-contacts">
+                        <li><i class="fas fa-map-marker-alt"></i> г. Москва, ул. Правды, д. 15</li>
+                        <li><i class="fas fa-phone"></i> +7 (495) 123-45-67</li>
+                        <li><i class="fas fa-envelope"></i> petrov@lawyer.ru</li>
+                        <li><i class="fas fa-clock"></i> Пн-Пт: 9:00-19:00</li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3 class="footer-title">Запись на консультацию</h3>
+                    <p>Заполните форму на сайте или позвоните по указанному номеру для записи.</p>
+                    <a href="booking.html" class="btn btn-secondary btn-small">Записаться онлайн</a>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 Адвокат Волков А.Н. Все права защищены.</p>
+                <p>Сайт не является публичной офертой</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="services.js"></script>
+</body>
+</html>

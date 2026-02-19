@@ -1,0 +1,432 @@
+/* contacts.css - стили для страницы контактов */
+
+/* Контейнер контактов */
+.contacts-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    margin-bottom: 80px;
+}
+
+@media (max-width: 992px) {
+    .contacts-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Секция с контактной информацией */
+.contact-info-card {
+    background-color: white;
+    border-radius: var(--border-radius);
+    padding: 40px;
+    box-shadow: var(--box-shadow);
+    margin-bottom: 30px;
+}
+
+.contact-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.2rem;
+    color: var(--primary-color);
+    margin-bottom: 10px;
+}
+
+.contact-subtitle {
+    color: var(--text-light);
+    margin-bottom: 40px;
+    font-size: 1.1rem;
+}
+
+/* Детали контактов */
+.contact-details {
+    margin-bottom: 40px;
+}
+
+.contact-detail {
+    display: flex;
+    margin-bottom: 30px;
+    padding-bottom: 30px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.contact-detail:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+.contact-icon {
+    margin-right: 25px;
+    flex-shrink: 0;
+}
+
+.contact-icon i {
+    font-size: 2.2rem;
+    color: var(--secondary-color);
+    width: 60px;
+    height: 60px;
+    background-color: rgba(212, 175, 55, 0.1);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.contact-content h4 {
+    font-size: 1.3rem;
+    color: var(--primary-color);
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+.contact-content p {
+    color: var(--accent-color);
+    margin-bottom: 5px;
+    line-height: 1.6;
+}
+
+.contact-note {
+    font-size: 0.9rem;
+    color: var(--text-light);
+    font-style: italic;
+    margin-top: 8px;
+}
+
+/* Социальные сети */
+.contact-social {
+    padding-top: 30px;
+    border-top: 1px solid #e2e8f0;
+}
+
+.contact-social h4 {
+    font-size: 1.3rem;
+    color: var(--primary-color);
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+.contact-social p {
+    color: var(--text-light);
+    margin-bottom: 25px;
+}
+
+.social-links {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 15px;
+}
+
+.social-link {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px 15px;
+    background-color: #f8f9fa;
+    border-radius: var(--border-radius);
+    text-decoration: none;
+    color: var(--accent-color);
+    transition: var(--transition);
+    border: 1px solid transparent;
+}
+
+.social-link:hover {
+    background-color: white;
+    border-color: var(--secondary-color);
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+.social-link i {
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.social-link span {
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+/* Карта */
+.contact-map-card {
+    background-color: white;
+    border-radius: var(--border-radius);
+    padding: 40px;
+    box-shadow: var(--box-shadow);
+}
+
+.contact-map-card h3 {
+    font-size: 1.8rem;
+    color: var(--primary-color);
+    margin-bottom: 25px;
+    font-family: 'Playfair Display', serif;
+}
+
+.map-container {
+    height: 350px;
+    border-radius: var(--border-radius);
+    overflow: hidden;
+    margin-bottom: 30px;
+    position: relative;
+    background-color: #f8f9fa;
+}
+
+.map-placeholder {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #edf2f7, #e2e8f0);
+}
+
+.map-overlay {
+    text-align: center;
+    color: var(--text-light);
+}
+
+.map-overlay i {
+    font-size: 4rem;
+    color: #cbd5e0;
+    margin-bottom: 20px;
+}
+
+.map-overlay p {
+    font-size: 1.1rem;
+}
+
+.map-instructions {
+    background-color: #f8f9fa;
+    padding: 25px;
+    border-radius: var(--border-radius);
+    border-left: 4px solid var(--secondary-color);
+}
+
+.map-instructions h4 {
+    font-size: 1.2rem;
+    color: var(--primary-color);
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+.map-instructions ol {
+    padding-left: 20px;
+    color: var(--accent-color);
+}
+
+.map-instructions li {
+    margin-bottom: 10px;
+    line-height: 1.6;
+}
+
+.map-instructions li:last-child {
+    margin-bottom: 0;
+}
+
+/* Форма обратной связи */
+.contact-form-card {
+    background-color: white;
+    border-radius: var(--border-radius);
+    padding: 40px;
+    box-shadow: var(--box-shadow);
+    margin-bottom: 30px;
+}
+
+.form-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.2rem;
+    color: var(--primary-color);
+    margin-bottom: 10px;
+}
+
+.form-subtitle {
+    color: var(--text-light);
+    margin-bottom: 30px;
+    font-size: 1.1rem;
+}
+
+.contact-form .form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+@media (max-width: 576px) {
+    .contact-form .form-row {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Экстренная помощь */
+.emergency-card {
+    background: linear-gradient(135deg, #fed7d7, #fc8181);
+    border-radius: var(--border-radius);
+    padding: 30px;
+    margin-bottom: 30px;
+    display: flex;
+    align-items: center;
+    border-left: 5px solid #e53e3e;
+}
+
+.emergency-icon {
+    margin-right: 25px;
+    flex-shrink: 0;
+}
+
+.emergency-icon i {
+    font-size: 3rem;
+    color: #742a2a;
+}
+
+.emergency-content {
+    flex: 1;
+}
+
+.emergency-content h3 {
+    font-size: 1.5rem;
+    color: #742a2a;
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+
+.emergency-content p {
+    color: #742a2a;
+    margin-bottom: 15px;
+    line-height: 1.6;
+}
+
+.emergency-phone {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.emergency-phone i {
+    font-size: 1.5rem;
+    color: #742a2a;
+    margin-right: 15px;
+}
+
+.emergency-phone a {
+    font-size: 1.5rem;
+    color: #742a2a;
+    font-weight: 700;
+    text-decoration: none;
+    transition: var(--transition);
+}
+
+.emergency-phone a:hover {
+    color: #c53030;
+    text-decoration: underline;
+}
+
+.emergency-note {
+    font-size: 0.9rem;
+    font-style: italic;
+}
+
+/* FAQ для контактов */
+.contact-faq {
+    background-color: white;
+    border-radius: var(--border-radius);
+    padding: 40px;
+    box-shadow: var(--box-shadow);
+}
+
+.contact-faq h3 {
+    font-size: 1.8rem;
+    color: var(--primary-color);
+    margin-bottom: 30px;
+    font-family: 'Playfair Display', serif;
+}
+
+.contact-faq .faq-item {
+    background-color: #f8f9fa;
+    border-radius: var(--border-radius);
+    margin-bottom: 15px;
+    overflow: hidden;
+}
+
+.contact-faq .faq-question {
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    font-weight: 600;
+    color: var(--primary-color);
+    transition: var(--transition);
+}
+
+.contact-faq .faq-question:hover {
+    background-color: #edf2f7;
+}
+
+.contact-faq .faq-question i {
+    color: var(--secondary-color);
+    transition: transform 0.3s ease;
+}
+
+.contact-faq .faq-item.active .faq-question i {
+    transform: rotate(180deg);
+}
+
+.contact-faq .faq-answer {
+    padding: 0 20px;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease, padding 0.3s ease;
+}
+
+.contact-faq .faq-item.active .faq-answer {
+    padding: 0 20px 20px;
+    max-height: 500px;
+}
+
+.contact-faq .faq-answer p {
+    color: var(--text-light);
+    line-height: 1.7;
+}
+
+/* reCAPTCHA */
+.g-recaptcha {
+    margin-bottom: 20px;
+}
+
+/* Адаптивные стили */
+@media (max-width: 768px) {
+    .contact-info-card,
+    .contact-form-card,
+    .contact-map-card,
+    .contact-faq {
+        padding: 30px 25px;
+    }
+    
+    .contact-title,
+    .form-title {
+        font-size: 1.8rem;
+    }
+    
+    .contact-detail {
+        flex-direction: column;
+    }
+    
+    .contact-icon {
+        margin-right: 0;
+        margin-bottom: 20px;
+    }
+    
+    .emergency-card {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .emergency-icon {
+        margin-right: 0;
+        margin-bottom: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .social-links {
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мои записи | Адвокат Волков А.Н.</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="animations.css">
+    <link rel="stylesheet" href="appointments.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="images/logo.png">
+</head>
+<body>
+    <!-- Навигация -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="index.html" class="logo">
+                    <div class="logo-icon">⚖️</div>
+                    <div class="logo-text">
+                        <span class="logo-name">Волков А.Н.</span>
+                        <span class="logo-profession">Адвокат</span>
+                    </div>
+                </a>
+                
+                <button class="menu-toggle" id="menuToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="about.html">Обо мне</a></li>
+                    <li><a href="services.html">Услуги</a></li>
+                    <li><a href="success.html">Успехи</a></li>
+                    <li><a href="booking.html">Запись</a></li>
+                    <li><a href="appointments.html" class="active">Мои записи</a></li>
+                    <li><a href="contacts.html">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Заголовок страницы -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Мои записи</h1>
+            <p>Управление вашими консультациями и встречами</p>
+        </div>
+    </section>
+
+    <!-- Содержимое страницы -->
+    <section class="page-content">
+        <div class="container">
+            <div class="appointments-container">
+                <!-- Заголовок с фильтрами -->
+                <div class="appointments-header">
+                    <div class="appointments-title-section">
+                        <h2 class="appointments-title">Ваши записи на консультации</h2>
+                        <p class="appointments-subtitle">Здесь отображены все ваши текущие и прошлые записи</p>
+                    </div>
+                    
+                    <div class="appointments-actions">
+                        <a href="booking.html" class="btn btn-primary">
+                            <i class="fas fa-plus"></i>
+                            <span>Новая запись</span>
+                        </a>
+                        <button class="btn btn-secondary" id="refreshAppointments">
+                            <i class="fas fa-sync-alt"></i>
+                            <span>Обновить</span>
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Фильтры и сортировка -->
+                <div class="appointments-filters">
+                    <div class="filter-group">
+                        <label for="statusFilter" class="filter-label">Статус:</label>
+                        <select id="statusFilter" class="filter-select">
+                            <option value="all">Все статусы</option>
+                            <option value="pending">Ожидание подтверждения</option>
+                            <option value="confirmed">Подтверждена</option>
+                            <option value="completed">Завершена</option>
+                            <option value="cancelled">Отменена</option>
+                        </select>
+                    </div>
+                    
+                    <div class="filter-group">
+                        <label for="serviceFilter" class="filter-label">Услуга:</label>
+                        <select id="serviceFilter" class="filter-select">
+                            <option value="all">Все услуги</option>
+                            <option value="consultation">Первичная консультация</option>
+                            <option value="criminal">Уголовное право</option>
+                            <option value="civil">Гражданское право</option>
+                            <option value="corporate">Корпоративное право</option>
+                            <option value="family">Семейное право</option>
+                            <option value="document">Анализ документов</option>
+                        </select>
+                    </div>
+                    
+                    <div class="filter-group">
+                        <label for="dateFilter" class="filter-label">Период:</label>
+                        <select id="dateFilter" class="filter-select">
+                            <option value="all">Все время</option>
+                            <option value="upcoming">Предстоящие</option>
+                            <option value="past">Прошедшие</option>
+                            <option value="today">Сегодня</option>
+                            <option value="week">На этой неделе</option>
+                            <option value="month">В этом месяце</option>
+                        </select>
+                    </div>
+                    
+                    <div class="filter-group">
+                        <button class="btn btn-secondary btn-small" id="clearFilters">
+                            <i class="fas fa-times"></i>
+                            <span>Сбросить</span>
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Список записей -->
+                <div class="appointments-list" id="appointmentsList">
+                    <!-- Записи будут загружены динамически -->
+                    <div class="loading-appointments">
+                        <div class="loading-spinner">
+                            <i class="fas fa-spinner fa-spin"></i>
+                        </div>
+                        <p>Загрузка ваших записей...</p>
+                    </div>
+                </div>
+                
+                <!-- Информация о пустом списке -->
+                <div class="no-appointments" id="noAppointments" style="display: none;">
+                    <div class="no-appointments-icon">
+                        <i class="fas fa-calendar-times"></i>
+                    </div>
+                    <h3>У вас нет записей</h3>
+                    <p>Вы еще не записывались на консультации. Запишитесь прямо сейчас!</p>
+                    <a href="booking.html" class="btn btn-primary">Записаться на консультацию</a>
+                </div>
+                
+                <!-- Статистика -->
+                <div class="appointments-stats">
+                    <div class="stats-card">
+                        <div class="stats-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="stats-content">
+                            <div class="stats-number" id="upcomingCount">0</div>
+                            <div class="stats-label">Предстоящих</div>
+                        </div>
+                    </div>
+                    
+                    <div class="stats-card">
+                        <div class="stats-icon">
+                            <i class="fas fa-check-circle"></i>
+                        </div>
+                        <div class="stats-content">
+                            <div class="stats-number" id="completedCount">0</div>
+                            <div class="stats-label">Завершено</div>
+                        </div>
+                    </div>
+                    
+                    <div class="stats-card">
+                        <div class="stats-icon">
+                            <i class="fas fa-times-circle"></i>
+                        </div>
+                        <div class="stats-content">
+                            <div class="stats-number" id="cancelledCount">0</div>
+                            <div class="stats-label">Отменено</div>
+                        </div>
+                    </div>
+                    
+                    <div class="stats-card">
+                        <div class="stats-icon">
+                            <i class="fas fa-calendar-alt"></i>
+                        </div>
+                        <div class="stats-content">
+                            <div class="stats-number" id="totalCount">0</div>
+                            <div class="stats-label">Всего записей</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Полезная информация -->
+                <div class="appointments-info">
+                    <h3>Полезная информация</h3>
+                    <div class="info-cards">
+                        <div class="info-card">
+                            <div class="info-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="info-content">
+                                <h4>Время консультации</h4>
+                                <p>Пожалуйста, приходите на 5-10 минут раньше назначенного времени. Консультация длится 1 час.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="info-card">
+                            <div class="info-icon">
+                                <i class="fas fa-file-contract"></i>
+                            </div>
+                            <div class="info-content">
+                                <h4>Подготовка документов</h4>
+                                <p>Приносите с собой все документы, связанные с вашим вопросом. Это поможет сделать консультацию более эффективной.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="info-card">
+                            <div class="info-icon">
+                                <i class="fas fa-ban"></i>
+                            </div>
+                            <div class="info-content">
+                                <h4>Отмена записи</h4>
+                                <p>Если вам нужно отменить запись, сделайте это как минимум за 24 часа до назначенного времени.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Модальное окно отмены записи -->
+    <div class="modal" id="cancelModal">
+        <div class="modal-overlay"></div>
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 class="modal-title">Отмена записи</h3>
+                <button class="modal-close">&times;</button>
+            </div>
+            <div class="modal-body">
+                <p>Вы уверены, что хотите отменить запись на консультацию?</p>
+                <div class="appointment-details-preview" id="cancelPreview"></div>
+                <div class="form-group">
+                    <label for="cancelReason" class="form-label">Причина отмены (необязательно):</label>
+                    <textarea id="cancelReason" class="form-control" rows="3" placeholder="Укажите причину отмены..."></textarea>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-secondary" id="cancelModalClose">Отмена</button>
+                <button class="btn btn-danger" id="confirmCancel">Отменить запись</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Модальное окно деталей записи -->
+    <div class="modal" id="detailsModal">
+        <div class="modal-overlay"></div>
+        <div class="modal-content modal-wide">
+            <div class="modal-header">
+                <h3 class="modal-title">Детали записи</h3>
+                <button class="modal-close">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="appointment-details-full" id="detailsContent"></div>
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-secondary" id="detailsModalClose">Закрыть</button>
+                <button class="btn btn-primary" id="printDetails">
+                    <i class="fas fa-print"></i>
+                    <span>Распечатать</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Футер -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <a href="index.html" class="logo footer-logo">
+                        <div class="logo-icon">⚖️</div>
+                        <div class="logo-text">
+                            <span class="logo-name">Волков А.Н.</span>
+                            <span class="logo-profession">Адвокат</span>
+                        </div>
+                    </a>
+                    <p class="footer-description">Профессиональная юридическая помощь по различным отраслям права с гарантией конфиденциальности и результата.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3 class="footer-title">Быстрые ссылки</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Главная</a></li>
+                        <li><a href="about.html">Обо мне</a></li>
+                        <li><a href="services.html">Услуги</a></li>
+                        <li><a href="success.html">Успехи</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3 class="footer-title">Контакты</h3>
+                    <ul class="footer-contacts">
+                        <li><i class="fas fa-map-marker-alt"></i> г. Москва, ул. Правды, д. 15</li>
+                        <li><i class="fas fa-phone"></i> +7 (495) 123-45-67</li>
+                        <li><i class="fas fa-envelope"></i> petrov@lawyer.ru</li>
+                        <li><i class="fas fa-clock"></i> Пн-Пт: 9:00-19:00</li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3 class="footer-title">Запись на консультацию</h3>
+                    <p>Заполните форму на сайте или позвоните по указанному номеру для записи.</p>
+                    <a href="booking.html" class="btn btn-secondary btn-small">Записаться онлайн</a>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 Адвокат Волков А.Н. Все права защищены.</p>
+                <p>Сайт не является публичной офертой</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="appointments.js"></script>
+</body>
+</html>

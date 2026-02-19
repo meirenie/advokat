@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Адвокат Волков А.Н.| Юридические услуги</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="animations.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="images/logo.png">
+</head>
+<body>
+    <!-- Навигация -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="index.html" class="logo">
+                    <div class="logo-icon">⚖️</div>
+                    <div class="logo-text">
+                        <span class="logo-name">Волков А.Н.</span>
+                        <span class="logo-profession">Адвокат</span>
+                    </div>
+                </a>
+                
+                <button class="menu-toggle" id="menuToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html" class="active">Главная</a></li>
+                    <li><a href="about.html">Обо мне</a></li>
+                    <li><a href="services.html">Услуги</a></li>
+                    <li><a href="success.html">Успехи</a></li>
+                    <li><a href="booking.html">Запись</a></li>
+                    <li><a href="appointments.html">Мои записи</a></li>
+                    <li><a href="contacts.html">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Герой-секция -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">Александр Николаевич Волков</h1>
+                    <h2 class="hero-subtitle">Адвокат с 15-летним опытом</h2>
+                    <p class="hero-description">Специализируюсь на уголовном, гражданском и корпоративном праве. Более 200 выигранных дел. Гарантирую конфиденциальность и профессиональный подход к каждому клиенту.</p>
+                    <div class="hero-buttons">
+                        <a href="booking.html" class="btn btn-primary">Записаться на консультацию</a>
+                        <a href="contacts.html" class="btn btn-secondary">Связаться со мной</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="image-frame">
+                        <img src="images/adbokat.jfif" alt="Адвокат Волков А.Н.">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Преимущества -->
+    <section class="advantages">
+        <div class="container">
+            <h2 class="section-title">Почему выбирают меня</h2>
+            <div class="advantages-grid">
+                <div class="advantage-card">
+                    <div class="advantage-icon">
+                        <i class="fas fa-gavel"></i>
+                    </div>
+                    <h3>Высокий процент выигранных дел</h3>
+                    <p>Более 85% дел завершаются в пользу моих клиентов благодаря тщательной подготовке и глубокому знанию права.</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Конфиденциальность</h3>
+                    <p>Полная защита личной информации клиента и адвокатская тайна гарантированы.</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3>Экономия времени</h3>
+                    <p>Оперативное решение юридических вопросов без задержек и бюрократических проволочек.</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <h3>Профессионализм</h3>
+                    <p>Член коллегии адвокатов, регулярное повышение квалификации, участие в юридических конференциях.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Специализации -->
+    <section class="specializations">
+        <div class="container">
+            <h2 class="section-title">Основные направления</h2>
+            <div class="specializations-grid">
+                <div class="specialization-card">
+                    <div class="specialization-header criminal">
+                        <i class="fas fa-balance-scale"></i>
+                        <h3>Уголовное право</h3>
+                    </div>
+                    <ul class="specialization-list">
+                        <li>Защита на следствии и в суде</li>
+                        <li>Обжалование приговоров</li>
+                        <li>Досрочное освобождение</li>
+                        <li>Адвокатский запрос</li>
+                    </ul>
+                    <a href="services.html#criminal" class="specialization-link">Подробнее →</a>
+                </div>
+                
+                <div class="specialization-card">
+                    <div class="specialization-header civil">
+                        <i class="fas fa-home"></i>
+                        <h3>Гражданское право</h3>
+                    </div>
+                    <ul class="specialization-list">
+                        <li>Жилищные споры</li>
+                        <li>Наследственные дела</li>
+                        <li>Семейные споры</li>
+                        <li>Защита прав потребителей</li>
+                    </ul>
+                    <a href="services.html#civil" class="specialization-link">Подробнее →</a>
+                </div>
+                
+                <div class="specialization-card">
+                    <div class="specialization-header corporate">
+                        <i class="fas fa-briefcase"></i>
+                        <h3>Корпоративное право</h3>
+                    </div>
+                    <ul class="specialization-list">
+                        <li>Регистрация бизнеса</li>
+                        <li>Договорная работа</li>
+                        <li>Налоговые споры</li>
+                        <li>Банкротство</li>
+                    </ul>
+                    <a href="services.html#corporate" class="specialization-link">Подробнее →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Отзывы -->
+    <section class="reviews">
+        <div class="container">
+            <h2 class="section-title">Отзывы клиентов</h2>
+            <div class="reviews-slider">
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="review-author">Марина С.</div>
+                        <div class="review-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="review-text">"Благодарю Александра Николаевича  за помощь в сложном наследственном деле. Профессионал своего дела, все объяснил, все сделал в срок. Результат превзошел ожидания!"</p>
+                    <div class="review-date">15.03.2025</div>
+                </div>
+                
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="review-author">Дмитрий К.</div>
+                        <div class="review-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                    </div>
+                    <p class="review-text">"Обращался по уголовному делу. Адвокат проявил максимальную вовлеченность, нашел слабые места в позиции обвинения. В итоге дело закрыли за отсутствием состава преступления."</p>
+                    <div class="review-date">22.01.2024</div>
+                </div>
+                
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="review-author">ООО "ТехноПрофи"</div>
+                        <div class="review-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="review-text">"Александр Николаевич помог нашей компании в сложном налоговом споре. Его глубокие знания и стратегический подход позволили добиться снижения штрафных санкций на 70%."</p>
+                    <div class="review-date">10.12.2023</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Нужна юридическая помощь?</h2>
+                <p>Запишитесь на первую консультацию и получите анализ вашей ситуации</p>
+                <a href="booking.html" class="btn btn-primary btn-large">Записаться сейчас</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <a href="index.html" class="logo footer-logo">
+                        <div class="logo-icon">⚖️</div>
+                        <div class="logo-text">
+                            <span class="logo-name">Волков А.Н.</span>
+                            <span class="logo-profession">Адвокат</span>
+                        </div>
+                    </a>
+                    <p class="footer-description">Профессиональная юридическая помощь по различным отраслям права с гарантией конфиденциальности и результата.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3 class="footer-title">Быстрые ссылки</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Главная</a></li>
+                        <li><a href="about.html">Обо мне</a></li>
+                        <li><a href="services.html">Услуги</a></li>
+                        <li><a href="success.html">Успехи</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3 class="footer-title">Контакты</h3>
+                    <ul class="footer-contacts">
+                        <li><i class="fas fa-map-marker-alt"></i> г. Москва, ул. Правды, д. 15</li>
+                        <li><i class="fas fa-phone"></i> +7 (495) 123-45-67</li>
+                        <li><i class="fas fa-envelope"></i> petrov@lawyer.ru</li>
+                        <li><i class="fas fa-clock"></i> Пн-Пт: 9:00-19:00</li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3 class="footer-title">Запись на консультацию</h3>
+                    <p>Заполните форму на сайте или позвоните по указанному номеру для записи.</p>
+                    <a href="booking.html" class="btn btn-secondary btn-small">Записаться онлайн</a>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 Адвокат Волков А.Н. Все права защищены.</p>
+                <p>Сайт не является публичной офертой</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

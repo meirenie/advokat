@@ -1,0 +1,325 @@
+/* services.css - дополнительные стили для страницы услуг */
+
+/* Навигация по услугам */
+.services-nav {
+    display: flex;
+    overflow-x: auto;
+    gap: 10px;
+    margin-bottom: 40px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #e2e8f0;
+    scrollbar-width: thin;
+    scrollbar-color: var(--secondary-color) #f1f1f1;
+}
+
+.services-nav::-webkit-scrollbar {
+    height: 6px;
+}
+
+.services-nav::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 3px;
+}
+
+.services-nav::-webkit-scrollbar-thumb {
+    background: var(--secondary-color);
+    border-radius: 3px;
+}
+
+.service-nav-link {
+    white-space: nowrap;
+    padding: 10px 20px;
+    background-color: #f8f9fa;
+    border-radius: 30px;
+    text-decoration: none;
+    color: var(--accent-color);
+    font-weight: 600;
+    transition: var(--transition);
+    border: 1px solid transparent;
+}
+
+.service-nav-link:hover,
+.service-nav-link.active {
+    background-color: var(--primary-color);
+    color: white;
+    border-color: var(--primary-color);
+}
+
+/* Секция услуги */
+.service-section {
+    margin-bottom: 80px;
+    padding-bottom: 40px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.service-section:last-of-type {
+    border-bottom: none;
+}
+
+.service-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+.service-icon {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 25px;
+    color: white;
+    font-size: 2.5rem;
+}
+
+.criminal-bg {
+    background: linear-gradient(135deg, #1a365d, #2d3748);
+}
+
+.civil-bg {
+    background: linear-gradient(135deg, #2c5282, #4a5568);
+}
+
+.corporate-bg {
+    background: linear-gradient(135deg, #2b6cb0, #5a67d8);
+}
+
+.family-bg {
+    background: linear-gradient(135deg, #9f7aea, #d53f8c);
+}
+
+.admin-bg {
+    background: linear-gradient(135deg, #38a169, #2f855a);
+}
+
+.consultation-bg {
+    background: linear-gradient(135deg, #dd6b20, #ed8936);
+}
+
+.service-title h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.5rem;
+    color: var(--primary-color);
+    margin-bottom: 10px;
+}
+
+.service-title p {
+    font-size: 1.2rem;
+    color: var(--text-light);
+}
+
+/* Содержимое услуги */
+.service-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+}
+
+.service-description h3 {
+    font-size: 1.8rem;
+    color: var(--accent-color);
+    margin-bottom: 20px;
+}
+
+.service-description p {
+    margin-bottom: 30px;
+    line-height: 1.8;
+}
+
+.service-features {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.feature {
+    display: flex;
+    align-items: center;
+}
+
+.feature i {
+    color: var(--secondary-color);
+    margin-right: 10px;
+    font-size: 1.2rem;
+}
+
+.service-cases {
+    background-color: #f8f9fa;
+    padding: 30px;
+    border-radius: var(--border-radius);
+    border-left: 5px solid var(--secondary-color);
+}
+
+.service-cases h3 {
+    font-size: 1.5rem;
+    color: var(--primary-color);
+    margin-bottom: 20px;
+}
+
+.service-cases ul {
+    list-style: none;
+    margin-bottom: 30px;
+}
+
+.service-cases li {
+    padding: 10px 0;
+    border-bottom: 1px solid #e2e8f0;
+    position: relative;
+    padding-left: 25px;
+}
+
+.service-cases li:before {
+    content: '•';
+    position: absolute;
+    left: 0;
+    color: var(--secondary-color);
+    font-size: 1.5rem;
+    line-height: 1;
+}
+
+.service-cases li:last-child {
+    border-bottom: none;
+}
+
+/* Таблица цен */
+.pricing-section {
+    margin-top: 80px;
+    padding-top: 60px;
+    border-top: 1px solid #e2e8f0;
+}
+
+.pricing-table {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-top: 50px;
+}
+
+.pricing-card {
+    background-color: white;
+    border-radius: var(--border-radius);
+    overflow: hidden;
+    box-shadow: var(--box-shadow);
+    transition: var(--transition);
+    position: relative;
+}
+
+.pricing-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+}
+
+.pricing-card.featured {
+    border: 2px solid var(--secondary-color);
+    transform: scale(1.05);
+}
+
+.pricing-card.featured:hover {
+    transform: scale(1.05) translateY(-10px);
+}
+
+.pricing-header {
+    padding: 40px 30px 30px;
+    text-align: center;
+    background: linear-gradient(135deg, var(--primary-color), var(--accent-color));
+    color: white;
+    position: relative;
+}
+
+.popular-badge {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    background-color: var(--secondary-color);
+    color: white;
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.pricing-header h3 {
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+    font-family: 'Playfair Display', serif;
+}
+
+.price {
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.price-period {
+    font-size: 1rem;
+    opacity: 0.9;
+}
+
+.pricing-features {
+    padding: 30px;
+    list-style: none;
+}
+
+.pricing-features li {
+    padding: 15px 0;
+    border-bottom: 1px solid #e2e8f0;
+    text-align: center;
+}
+
+.pricing-features li:last-child {
+    border-bottom: none;
+}
+
+.pricing-card .btn {
+    display: block;
+    margin: 0 30px 30px;
+    text-align: center;
+}
+
+/* Адаптивные стили для страницы услуг */
+@media (max-width: 992px) {
+    .service-content {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+    
+    .pricing-table {
+        grid-template-columns: 1fr;
+    }
+    
+    .pricing-card.featured {
+        transform: scale(1);
+    }
+    
+    .pricing-card.featured:hover {
+        transform: translateY(-10px);
+    }
+}
+
+@media (max-width: 768px) {
+    .service-header {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .service-icon {
+        margin-right: 0;
+        margin-bottom: 20px;
+    }
+    
+    .service-title h2 {
+        font-size: 2rem;
+    }
+    
+    .service-features {
+        grid-template-columns: 1fr;
+    }
+    
+    .services-nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
